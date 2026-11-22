@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Obsidian Hoodie",
+    "price": 850,
+    "category": "hoodies",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80",
+    "description": "Premium heavyweight hoodie in deep obsidian black. Oversized fit with embroidered Jealousy logo.",
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Velvet Noir Tee",
+    "price": 550,
+    "category": "tees",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80",
+    "description": "Soft-touch cotton tee with velvet-flocked Jealousy crest. Relaxed drop-shoulder silhouette.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Envy Cargo Pants",
+    "price": 750,
+    "category": "bottoms",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80",
+    "description": "Tactical cargo pants with hidden pockets and adjustable ankle cuffs. Washed black finish.",
+    "sizes": ["28", "30", "32", "34", "36"],
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Shadow Cap",
+    "price": 500,
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c334e67a?w=600&q=80",
+    "description": "Unstructured dad cap with tonal Jealousy embroidery. Adjustable brass buckle closure.",
+    "sizes": ["One Size"],
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Midnight Crewneck",
+    "price": 700,
+    "category": "hoodies",
+    "image": "https://images.unsplash.com/photo-1578768079470-c6e1e55e9e14?w=600&q=80",
+    "description": "Fleece-lined crewneck sweatshirt in midnight navy. Puff-print Jealousy wordmark across chest.",
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "Desire Jacket",
+    "price": 900,
+    "category": "outerwear",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80",
+    "description": "Water-resistant bomber jacket with satin lining. Features hidden zip pockets and Jealousy chain tag.",
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": true
+  },
+  {
+    "id": 7,
+    "name": "Covet Beanie",
+    "price": 500,
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80",
+    "description": "Ribbed knit beanie in charcoal with woven Jealousy label. One size fits all.",
+    "sizes": ["One Size"],
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Phantom Shorts",
+    "price": 600,
+    "category": "bottoms",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=600&q=80",
+    "description": "Mesh-lined athletic shorts with reflective Jealousy stripe. Quick-dry fabric with zip pocket.",
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": false
+  }
+]

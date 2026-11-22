@@ -1,0 +1,25 @@
+[
+  {
+    "orderId": "JLY-MWRXAQOZ",
+    "customer": {
+      "city": "Cairo",
+      "name": "Adham Fathy",
+      "phone": "01000000000",
+      "notes": "Leave at door",
+      "email": "adham.mfathy2@gmail.com",
+      "address": "Nasr City"
+    },
+    "items": [
+      {
+        "price": 850,
+        "name": "Obsidian Hoodie",
+        "id": 1,
+        "size": "L",
+        "qty": 1
+      }
+    ],
+    "total": 850,
+    "status": "pending",
+    "createdAt": "2026-11-22T14:19:20.099Z"
+  }
+]
